@@ -22,7 +22,7 @@ namespace UnityEditor.Experimental.VFX.Toolbox.ImageSequencer
                     return GetOutputHeight();
                 else
                     return
-                        InputSequence.width;
+                        InputSequence.height;
             }
         }
 
